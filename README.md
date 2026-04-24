@@ -339,9 +339,9 @@ Add comments for complex logic
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 👨‍💻 Author
-Your Name
+Pawan Kumar
 
-GitHub: @yourusername
+GitHub: @pkverma7750it
 
 LinkedIn: Your LinkedIn
 
@@ -359,9 +359,7 @@ All Contributors - Who help improve this project
 📧 Contact & Support
 Report issues: GitHub Issues
 
-Email: your.email@example.com
-
-Twitter: @yourhandle
+Email: pkverma7750it@gmail.com
 
 ⭐ Show Your Support
 If this project helped you, please give it a ⭐ on GitHub!
